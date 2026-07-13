@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "Open in VLC",
+  "version": "1.0.0",
+  "description": "Stream the current video in VLC with one click",
+  "permissions": ["nativeMessaging", "activeTab", "tabs", "storage"],
+  "options_ui": {
+    "page": "options.html"
+  },
+  "browser_action": {
+    "default_title": "Open in VLC",
+    "default_icon": {
+      "16": "icon.svg",
+      "32": "icon.svg"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ytvlc@dru",
+      "strict_min_version": "78.0"
+    }
+  }
+}

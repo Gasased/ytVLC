@@ -1,0 +1,9 @@
+﻿{
+    "name":  "com.ytvlc.host",
+    "description":  "Opens URLs from the ytVLC Firefox extension in VLC (streaming, no download)",
+    "path":  "F:\\_projects\\dru\\ytVLC\\host\\open_in_vlc.bat",
+    "type":  "stdio",
+    "allowed_extensions":  [
+                               "ytvlc@dru"
+                           ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Stylized traffic cone with play-triangle cutout -->
+  <path fill="context-fill" fill-opacity="context-fill-opacity" fill-rule="evenodd"
+        d="M6.6 1.5A1 1 0 0 1 7.57.75h.86a1 1 0 0 1 .97.75l2.6 10.25H14a1 1 0 0 1 1 1v1.5a.75.75 0 0 1-.75.75H1.75A.75.75 0 0 1 1 14.25v-1.5a1 1 0 0 1 1-1h2ZM6.5 6.5v4l3.5-2Z"/>
+</svg>

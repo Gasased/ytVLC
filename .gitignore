@@ -1,0 +1,4 @@
+host/last_run.log
+*.xpi
+*.zip
+.claude/

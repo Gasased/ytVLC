@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: sans-serif; padding: 12px; min-width: 260px; }
+    label { display: block; margin-bottom: 6px; font-weight: 600; }
+    select { width: 100%; padding: 4px; }
+    p { color: #666; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <label for="quality">Maximum video quality</label>
+  <select id="quality">
+    <option value="best">Best available</option>
+    <option value="2160">2160p (4K)</option>
+    <option value="1440">1440p (2K)</option>
+    <option value="1080">1080p</option>
+    <option value="720">720p</option>
+    <option value="480">480p</option>
+  </select>
+  <p>Applies to YouTube links resolved via yt-dlp. Saved automatically.</p>
+  <script src="options.js"></script>
+</body>
+</html>
